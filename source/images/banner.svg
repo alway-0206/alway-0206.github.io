@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 640" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a1028"/>
+      <stop offset="0.42" stop-color="#24345f"/>
+      <stop offset="0.72" stop-color="#a95560"/>
+      <stop offset="1" stop-color="#f3b37e"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ffe6b0" stop-opacity="0.95"/>
+      <stop offset="0.45" stop-color="#f6b06f" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#f6b06f" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="veil" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#050914" stop-opacity="0.16"/>
+      <stop offset="0.5" stop-color="#050914" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#050914" stop-opacity="0.30"/>
+    </linearGradient>
+    <linearGradient id="farMountain" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#34446a"/>
+      <stop offset="1" stop-color="#1a2442"/>
+    </linearGradient>
+    <linearGradient id="nearMountain" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#141c36"/>
+      <stop offset="1" stop-color="#090e1e"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1920" height="640" fill="url(#sky)"/>
+  <circle cx="1420" cy="330" r="300" fill="url(#sunGlow)"/>
+  <circle cx="1420" cy="330" r="64" fill="#ffe3af" opacity="0.92"/>
+
+  <g fill="#ffffff" opacity="0.35">
+    <circle cx="180" cy="90" r="2"/><circle cx="320" cy="150" r="1.6"/>
+    <circle cx="520" cy="70" r="1.8"/><circle cx="760" cy="120" r="1.4"/>
+    <circle cx="980" cy="60" r="2"/><circle cx="1180" cy="140" r="1.5"/>
+    <circle cx="1640" cy="90" r="1.7"/><circle cx="1800" cy="160" r="1.4"/>
+  </g>
+
+  <g fill="#f7d6c0" opacity="0.22">
+    <path d="M120 300c120-26 210-12 300 18-90 6-190 14-300-18z"/>
+    <path d="M300 355c180-34 300-18 430 20-150 4-290 12-430-20z"/>
+    <path d="M1300 230c150-30 260-16 380 18-130 8-250 14-380-18z"/>
+  </g>
+
+  <path d="M0 430 L180 350 L330 420 L520 320 L700 415 L900 345 L1080 430 L1280 360 L1500 430 L1700 370 L1920 440 L1920 640 L0 640 Z" fill="url(#farMountain)" opacity="0.85"/>
+  <path d="M0 500 L220 405 L430 490 L640 395 L860 495 L1080 420 L1320 500 L1540 425 L1760 505 L1920 450 L1920 640 L0 640 Z" fill="url(#nearMountain)"/>
+  <rect width="1920" height="640" fill="url(#veil)"/>
+</svg>
