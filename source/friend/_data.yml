@@ -1,7 +1,6 @@
 # 友链数据：每条包含 name / url / desc / image
-# 例：
-# - name: 朋友的博客
-#   url: https://example.com
-#   desc: 一句介绍
-#   image: https://example.com/avatar.png
-[]
+
+- name: Ciallo~
+  url: https://anyangblog.cn
+  desc: 山高水长，来日方长
+  image: https://anyangblog.cn/avatar/avatar2.jpg
